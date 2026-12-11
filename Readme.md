@@ -19,11 +19,11 @@
 
 <!--  Caution: Installing Aware IM update (Setup.exe), overwrites and resets Tomcat & JDK folders back to default. In fact, all files are replaced during update. Always keep all new and amended files incl. images separately and copy+paste them back once the install is complete. -->
 
-#### [**👍 Tomcat `11.0.29`**](http://tomcat.apache.org/) - 9 Nov, 2026. 11.0.6 bundled with the latest Aware IM. Tomcat 11 is designed to run on `Java 17 or later`. 
+#### [**👍 Tomcat `11.0.30`**](http://tomcat.apache.org/) - 3 Dec, 2026. 11.0.6 bundled with the latest Aware IM. Tomcat 11 is designed to run on `Java 17 or later`. 
 
 - [**Download Tomcat v11**](https://tomcat.apache.org/download-11.cgi) - 64bit recommended. Manual Install required.
 
-#### [**📉 Tomcat `10.1.61`**](http://tomcat.apache.org/) - 6 Oct, 2026. Tomcat 10 is designed to run on `Java SE 11 or later`
+#### [**📉 Tomcat `10.1.63`**](http://tomcat.apache.org/) - 4 Dec, 2026. Tomcat 10 is designed to run on `Java SE 11 or later`
 
 
 #### Java JDK
