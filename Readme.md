@@ -100,12 +100,12 @@
 - **PostgreSQL**
 
   - [PostgreSQL](https://www.postgresql.org/) is a powerful, open source object-relational database system.
-  - [Download](https://www.postgresql.org/download/) - Version `18.6` <!-- https://endoflife.date/postgresql -->
+  - [Download](https://www.postgresql.org/download/) - Version [`19.0`](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) <!-- https://endoflife.date/postgresql -->
 
 - **Maria DB**
 
   - [**MariaDB**](https://mariadb.org/) - Free and open-source software under the GNU General Public License.
-  - [Download](https://mariadb.org/download/) - Version `12.3.2`.
+  - [Download](https://mariadb.org/download/) - Version [`12.3.4`](https://mariadb.org/download/?t=mariadb&p=mariadb&r=12.3.4&os=windows&cpu=x86_64&pkg=msi).
 
 - [**SQL Server**](https://www.microsoft.com/en-in/sql-server/)
 
